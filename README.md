@@ -15,10 +15,6 @@ I specialize in software development and web solutions — custom programming se
 - ✍️ **Content creation & production**
 - 🎬 **Video creation & editing**
 
-## Suggested GitHub bio (fits the 160-character limit)
-
-> IT Developer & Programmer focused on software, AI-powered solutions, websites & apps for clients worldwide.
-
 ---
 
 *Portfolio link and contact details to be added.*
