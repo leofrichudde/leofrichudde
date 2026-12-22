@@ -4,6 +4,16 @@
 
 I specialize in software development and web solutions — custom programming services, AI-powered solutions, websites, and applications, delivered as complete technical solutions for freelance clients.
 
+## Featured open source project
+
+### [DevNest](https://github.com/leofrichudde/DevNest) · Windows desktop app
+
+I built DevNest to keep local projects, development servers and Git changes in one place. You can start a frontend and API together, find repositories with uncommitted changes and review a diff before you push.
+
+**Rust · Tauri · React · TypeScript** · MIT licensed
+
+[Watch the demo](https://github.com/leofrichudde/DevNest#devnest-in-action) · [Download for Windows](https://github.com/leofrichudde/DevNest/releases/latest) · [Getting started](https://github.com/leofrichudde/DevNest/blob/main/docs/GETTING_STARTED.md)
+
 ## What I do
 
 - 💻 **Professional programming** — custom software and technical solutions
